@@ -1,0 +1,14 @@
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\PrimeNumber\PrimeNumber\bin\Debug\net9.0\PrimeNumber.exe
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\PrimeNumber\PrimeNumber\bin\Debug\net9.0\PrimeNumber.deps.json
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\PrimeNumber\PrimeNumber\bin\Debug\net9.0\PrimeNumber.runtimeconfig.json
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\PrimeNumber\PrimeNumber\bin\Debug\net9.0\PrimeNumber.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\PrimeNumber\PrimeNumber\bin\Debug\net9.0\PrimeNumber.pdb
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\PrimeNumber\PrimeNumber\obj\Debug\net9.0\PrimeNumber.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\PrimeNumber\PrimeNumber\obj\Debug\net9.0\PrimeNumber.AssemblyInfoInputs.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\PrimeNumber\PrimeNumber\obj\Debug\net9.0\PrimeNumber.AssemblyInfo.cs
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\PrimeNumber\PrimeNumber\obj\Debug\net9.0\PrimeNumber.csproj.CoreCompileInputs.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\PrimeNumber\PrimeNumber\obj\Debug\net9.0\PrimeNumber.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\PrimeNumber\PrimeNumber\obj\Debug\net9.0\refint\PrimeNumber.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\PrimeNumber\PrimeNumber\obj\Debug\net9.0\PrimeNumber.pdb
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\PrimeNumber\PrimeNumber\obj\Debug\net9.0\PrimeNumber.genruntimeconfig.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\PrimeNumber\PrimeNumber\obj\Debug\net9.0\ref\PrimeNumber.dll

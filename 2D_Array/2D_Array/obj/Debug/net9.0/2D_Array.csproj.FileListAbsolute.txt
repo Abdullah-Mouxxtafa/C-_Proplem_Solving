@@ -1,0 +1,14 @@
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\2D_Array\2D_Array\bin\Debug\net9.0\2D_Array.exe
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\2D_Array\2D_Array\bin\Debug\net9.0\2D_Array.deps.json
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\2D_Array\2D_Array\bin\Debug\net9.0\2D_Array.runtimeconfig.json
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\2D_Array\2D_Array\bin\Debug\net9.0\2D_Array.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\2D_Array\2D_Array\bin\Debug\net9.0\2D_Array.pdb
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\2D_Array\2D_Array\obj\Debug\net9.0\2D_Array.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\2D_Array\2D_Array\obj\Debug\net9.0\2D_Array.AssemblyInfoInputs.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\2D_Array\2D_Array\obj\Debug\net9.0\2D_Array.AssemblyInfo.cs
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\2D_Array\2D_Array\obj\Debug\net9.0\2D_Array.csproj.CoreCompileInputs.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\2D_Array\2D_Array\obj\Debug\net9.0\2D_Array.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\2D_Array\2D_Array\obj\Debug\net9.0\refint\2D_Array.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\2D_Array\2D_Array\obj\Debug\net9.0\2D_Array.pdb
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\2D_Array\2D_Array\obj\Debug\net9.0\2D_Array.genruntimeconfig.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\2D_Array\2D_Array\obj\Debug\net9.0\ref\2D_Array.dll

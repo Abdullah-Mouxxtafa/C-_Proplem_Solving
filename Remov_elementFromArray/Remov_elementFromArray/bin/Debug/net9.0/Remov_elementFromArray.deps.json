@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Remov_elementFromArray/1.0.0": {
+        "runtime": {
+          "Remov_elementFromArray.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Remov_elementFromArray/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Copy_from_start_and_end_array", "Copy_from_start_and_end_array\Copy_from_start_and_end_array.csproj", "{967D149D-C2CE-4081-9272-5BF58CE2EAD3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{967D149D-C2CE-4081-9272-5BF58CE2EAD3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{967D149D-C2CE-4081-9272-5BF58CE2EAD3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{967D149D-C2CE-4081-9272-5BF58CE2EAD3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{967D149D-C2CE-4081-9272-5BF58CE2EAD3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {33D69A08-B6B7-4C11-A4BD-46F4EE7C890C}
+	EndGlobalSection
+EndGlobal

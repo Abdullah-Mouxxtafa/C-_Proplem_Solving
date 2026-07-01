@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "defrance_between_two_array/1.0.0": {
+        "runtime": {
+          "defrance_between_two_array.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "defrance_between_two_array/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

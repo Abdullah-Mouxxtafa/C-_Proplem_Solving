@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Merg2array2", "Merg2array2\Merg2array2.csproj", "{7FD6015E-C6F0-4822-8243-9DCDC8F63B79}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7FD6015E-C6F0-4822-8243-9DCDC8F63B79}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7FD6015E-C6F0-4822-8243-9DCDC8F63B79}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7FD6015E-C6F0-4822-8243-9DCDC8F63B79}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7FD6015E-C6F0-4822-8243-9DCDC8F63B79}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {64A2D213-E943-4DBB-93C7-3908BE97A84B}
+	EndGlobalSection
+EndGlobal

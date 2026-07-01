@@ -1,0 +1,14 @@
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\String_Operations\String_Operations\bin\Debug\net9.0\String_Operations.exe
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\String_Operations\String_Operations\bin\Debug\net9.0\String_Operations.deps.json
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\String_Operations\String_Operations\bin\Debug\net9.0\String_Operations.runtimeconfig.json
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\String_Operations\String_Operations\bin\Debug\net9.0\String_Operations.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\String_Operations\String_Operations\bin\Debug\net9.0\String_Operations.pdb
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\String_Operations\String_Operations\obj\Debug\net9.0\String_Operations.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\String_Operations\String_Operations\obj\Debug\net9.0\String_Operations.AssemblyInfoInputs.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\String_Operations\String_Operations\obj\Debug\net9.0\String_Operations.AssemblyInfo.cs
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\String_Operations\String_Operations\obj\Debug\net9.0\String_Operations.csproj.CoreCompileInputs.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\String_Operations\String_Operations\obj\Debug\net9.0\String_Operations.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\String_Operations\String_Operations\obj\Debug\net9.0\refint\String_Operations.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\String_Operations\String_Operations\obj\Debug\net9.0\String_Operations.pdb
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\String_Operations\String_Operations\obj\Debug\net9.0\String_Operations.genruntimeconfig.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\String_Operations\String_Operations\obj\Debug\net9.0\ref\String_Operations.dll

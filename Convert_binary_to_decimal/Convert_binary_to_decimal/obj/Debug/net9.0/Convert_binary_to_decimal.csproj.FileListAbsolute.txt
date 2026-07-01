@@ -1,0 +1,14 @@
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Convert_binary_to_decimal\Convert_binary_to_decimal\bin\Debug\net9.0\Convert_binary_to_decimal.exe
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Convert_binary_to_decimal\Convert_binary_to_decimal\bin\Debug\net9.0\Convert_binary_to_decimal.deps.json
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Convert_binary_to_decimal\Convert_binary_to_decimal\bin\Debug\net9.0\Convert_binary_to_decimal.runtimeconfig.json
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Convert_binary_to_decimal\Convert_binary_to_decimal\bin\Debug\net9.0\Convert_binary_to_decimal.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Convert_binary_to_decimal\Convert_binary_to_decimal\bin\Debug\net9.0\Convert_binary_to_decimal.pdb
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Convert_binary_to_decimal\Convert_binary_to_decimal\obj\Debug\net9.0\Convert_binary_to_decimal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Convert_binary_to_decimal\Convert_binary_to_decimal\obj\Debug\net9.0\Convert_binary_to_decimal.AssemblyInfoInputs.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Convert_binary_to_decimal\Convert_binary_to_decimal\obj\Debug\net9.0\Convert_binary_to_decimal.AssemblyInfo.cs
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Convert_binary_to_decimal\Convert_binary_to_decimal\obj\Debug\net9.0\Convert_binary_to_decimal.csproj.CoreCompileInputs.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Convert_binary_to_decimal\Convert_binary_to_decimal\obj\Debug\net9.0\Convert_binary_to_decimal.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Convert_binary_to_decimal\Convert_binary_to_decimal\obj\Debug\net9.0\refint\Convert_binary_to_decimal.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Convert_binary_to_decimal\Convert_binary_to_decimal\obj\Debug\net9.0\Convert_binary_to_decimal.pdb
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Convert_binary_to_decimal\Convert_binary_to_decimal\obj\Debug\net9.0\Convert_binary_to_decimal.genruntimeconfig.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Convert_binary_to_decimal\Convert_binary_to_decimal\obj\Debug\net9.0\ref\Convert_binary_to_decimal.dll

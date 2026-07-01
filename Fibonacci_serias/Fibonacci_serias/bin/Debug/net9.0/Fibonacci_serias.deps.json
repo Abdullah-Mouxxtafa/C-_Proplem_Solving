@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Fibonacci_serias/1.0.0": {
+        "runtime": {
+          "Fibonacci_serias.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Fibonacci_serias/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

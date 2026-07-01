@@ -1,0 +1,14 @@
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_Half_Array\Copy_Half_Array\bin\Debug\net9.0\Copy_Half_Array.exe
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_Half_Array\Copy_Half_Array\bin\Debug\net9.0\Copy_Half_Array.deps.json
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_Half_Array\Copy_Half_Array\bin\Debug\net9.0\Copy_Half_Array.runtimeconfig.json
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_Half_Array\Copy_Half_Array\bin\Debug\net9.0\Copy_Half_Array.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_Half_Array\Copy_Half_Array\bin\Debug\net9.0\Copy_Half_Array.pdb
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_Half_Array\Copy_Half_Array\obj\Debug\net9.0\Copy_Half_Array.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_Half_Array\Copy_Half_Array\obj\Debug\net9.0\Copy_Half_Array.AssemblyInfoInputs.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_Half_Array\Copy_Half_Array\obj\Debug\net9.0\Copy_Half_Array.AssemblyInfo.cs
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_Half_Array\Copy_Half_Array\obj\Debug\net9.0\Copy_Half_Array.csproj.CoreCompileInputs.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_Half_Array\Copy_Half_Array\obj\Debug\net9.0\Copy_Half_Array.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_Half_Array\Copy_Half_Array\obj\Debug\net9.0\refint\Copy_Half_Array.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_Half_Array\Copy_Half_Array\obj\Debug\net9.0\Copy_Half_Array.pdb
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_Half_Array\Copy_Half_Array\obj\Debug\net9.0\Copy_Half_Array.genruntimeconfig.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_Half_Array\Copy_Half_Array\obj\Debug\net9.0\ref\Copy_Half_Array.dll

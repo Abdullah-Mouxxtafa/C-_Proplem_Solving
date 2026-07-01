@@ -1,0 +1,14 @@
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Fibonacci_serias\Fibonacci_serias\bin\Debug\net9.0\Fibonacci_serias.exe
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Fibonacci_serias\Fibonacci_serias\bin\Debug\net9.0\Fibonacci_serias.deps.json
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Fibonacci_serias\Fibonacci_serias\bin\Debug\net9.0\Fibonacci_serias.runtimeconfig.json
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Fibonacci_serias\Fibonacci_serias\bin\Debug\net9.0\Fibonacci_serias.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Fibonacci_serias\Fibonacci_serias\bin\Debug\net9.0\Fibonacci_serias.pdb
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Fibonacci_serias\Fibonacci_serias\obj\Debug\net9.0\Fibonacci_serias.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Fibonacci_serias\Fibonacci_serias\obj\Debug\net9.0\Fibonacci_serias.AssemblyInfoInputs.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Fibonacci_serias\Fibonacci_serias\obj\Debug\net9.0\Fibonacci_serias.AssemblyInfo.cs
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Fibonacci_serias\Fibonacci_serias\obj\Debug\net9.0\Fibonacci_serias.csproj.CoreCompileInputs.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Fibonacci_serias\Fibonacci_serias\obj\Debug\net9.0\Fibonacci_serias.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Fibonacci_serias\Fibonacci_serias\obj\Debug\net9.0\refint\Fibonacci_serias.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Fibonacci_serias\Fibonacci_serias\obj\Debug\net9.0\Fibonacci_serias.pdb
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Fibonacci_serias\Fibonacci_serias\obj\Debug\net9.0\Fibonacci_serias.genruntimeconfig.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Fibonacci_serias\Fibonacci_serias\obj\Debug\net9.0\ref\Fibonacci_serias.dll

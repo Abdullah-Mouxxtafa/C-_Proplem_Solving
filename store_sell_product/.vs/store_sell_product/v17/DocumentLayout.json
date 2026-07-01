@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Learn .NET_FILE\\C#_Proplem_Solving_Course\\store_sell_product\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{03832D3F-D61A-46B2-9626-E4B9016EFFEF}|store_sell_product\\store_sell_product.csproj|c:\\learn .net_file\\c#_proplem_solving_course\\store_sell_product\\store_sell_product\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03832D3F-D61A-46B2-9626-E4B9016EFFEF}|store_sell_product\\store_sell_product.csproj|solutionrelative:store_sell_product\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Learn .NET_FILE\\C#_Proplem_Solving_Course\\store_sell_product\\store_sell_product\\Program.cs",
+              "RelativeDocumentMoniker": "store_sell_product\\Program.cs",
+              "ToolTip": "C:\\Learn .NET_FILE\\C#_Proplem_Solving_Course\\store_sell_product\\store_sell_product\\Program.cs*",
+              "RelativeToolTip": "store_sell_product\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T12:05:30.235Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

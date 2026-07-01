@@ -1,0 +1,14 @@
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\defrance_between_two_array\defrance_between_two_array\bin\Debug\net9.0\defrance_between_two_array.exe
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\defrance_between_two_array\defrance_between_two_array\bin\Debug\net9.0\defrance_between_two_array.deps.json
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\defrance_between_two_array\defrance_between_two_array\bin\Debug\net9.0\defrance_between_two_array.runtimeconfig.json
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\defrance_between_two_array\defrance_between_two_array\bin\Debug\net9.0\defrance_between_two_array.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\defrance_between_two_array\defrance_between_two_array\bin\Debug\net9.0\defrance_between_two_array.pdb
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\defrance_between_two_array\defrance_between_two_array\obj\Debug\net9.0\defrance_between_two_array.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\defrance_between_two_array\defrance_between_two_array\obj\Debug\net9.0\defrance_between_two_array.AssemblyInfoInputs.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\defrance_between_two_array\defrance_between_two_array\obj\Debug\net9.0\defrance_between_two_array.AssemblyInfo.cs
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\defrance_between_two_array\defrance_between_two_array\obj\Debug\net9.0\defrance_between_two_array.csproj.CoreCompileInputs.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\defrance_between_two_array\defrance_between_two_array\obj\Debug\net9.0\defrance_between_two_array.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\defrance_between_two_array\defrance_between_two_array\obj\Debug\net9.0\refint\defrance_between_two_array.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\defrance_between_two_array\defrance_between_two_array\obj\Debug\net9.0\defrance_between_two_array.pdb
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\defrance_between_two_array\defrance_between_two_array\obj\Debug\net9.0\defrance_between_two_array.genruntimeconfig.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\defrance_between_two_array\defrance_between_two_array\obj\Debug\net9.0\ref\defrance_between_two_array.dll

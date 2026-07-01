@@ -1,0 +1,14 @@
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_from_start_and_end_array\Copy_from_start_and_end_array\bin\Debug\net9.0\Copy_from_start_and_end_array.exe
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_from_start_and_end_array\Copy_from_start_and_end_array\bin\Debug\net9.0\Copy_from_start_and_end_array.deps.json
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_from_start_and_end_array\Copy_from_start_and_end_array\bin\Debug\net9.0\Copy_from_start_and_end_array.runtimeconfig.json
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_from_start_and_end_array\Copy_from_start_and_end_array\bin\Debug\net9.0\Copy_from_start_and_end_array.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_from_start_and_end_array\Copy_from_start_and_end_array\bin\Debug\net9.0\Copy_from_start_and_end_array.pdb
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_from_start_and_end_array\Copy_from_start_and_end_array\obj\Debug\net9.0\Copy_from_start_and_end_array.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_from_start_and_end_array\Copy_from_start_and_end_array\obj\Debug\net9.0\Copy_from_start_and_end_array.AssemblyInfoInputs.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_from_start_and_end_array\Copy_from_start_and_end_array\obj\Debug\net9.0\Copy_from_start_and_end_array.AssemblyInfo.cs
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_from_start_and_end_array\Copy_from_start_and_end_array\obj\Debug\net9.0\Copy_from_start_and_end_array.csproj.CoreCompileInputs.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_from_start_and_end_array\Copy_from_start_and_end_array\obj\Debug\net9.0\Copy_from_start_and_end_array.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_from_start_and_end_array\Copy_from_start_and_end_array\obj\Debug\net9.0\refint\Copy_from_start_and_end_array.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_from_start_and_end_array\Copy_from_start_and_end_array\obj\Debug\net9.0\Copy_from_start_and_end_array.pdb
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_from_start_and_end_array\Copy_from_start_and_end_array\obj\Debug\net9.0\Copy_from_start_and_end_array.genruntimeconfig.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_from_start_and_end_array\Copy_from_start_and_end_array\obj\Debug\net9.0\ref\Copy_from_start_and_end_array.dll

@@ -1,0 +1,14 @@
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_Array\Copy_Array\bin\Debug\net9.0\Copy_Array.exe
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_Array\Copy_Array\bin\Debug\net9.0\Copy_Array.deps.json
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_Array\Copy_Array\bin\Debug\net9.0\Copy_Array.runtimeconfig.json
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_Array\Copy_Array\bin\Debug\net9.0\Copy_Array.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_Array\Copy_Array\bin\Debug\net9.0\Copy_Array.pdb
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_Array\Copy_Array\obj\Debug\net9.0\Copy_Array.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_Array\Copy_Array\obj\Debug\net9.0\Copy_Array.AssemblyInfoInputs.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_Array\Copy_Array\obj\Debug\net9.0\Copy_Array.AssemblyInfo.cs
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_Array\Copy_Array\obj\Debug\net9.0\Copy_Array.csproj.CoreCompileInputs.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_Array\Copy_Array\obj\Debug\net9.0\Copy_Array.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_Array\Copy_Array\obj\Debug\net9.0\refint\Copy_Array.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_Array\Copy_Array\obj\Debug\net9.0\Copy_Array.pdb
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_Array\Copy_Array\obj\Debug\net9.0\Copy_Array.genruntimeconfig.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Copy_Array\Copy_Array\obj\Debug\net9.0\ref\Copy_Array.dll

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Convert_binary_to_decimal/1.0.0": {
+        "runtime": {
+          "Convert_binary_to_decimal.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Convert_binary_to_decimal/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

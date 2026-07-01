@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Learn .NET_FILE\\C#_Proplem_Solving_Course\\Convert_binary_to_decimal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{77FA8E8C-A48D-4335-8E9E-A8ECF48A9CDE}|Convert_binary_to_decimal\\Convert_binary_to_decimal.csproj|c:\\learn .net_file\\c#_proplem_solving_course\\convert_binary_to_decimal\\convert_binary_to_decimal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77FA8E8C-A48D-4335-8E9E-A8ECF48A9CDE}|Convert_binary_to_decimal\\Convert_binary_to_decimal.csproj|solutionrelative:convert_binary_to_decimal\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Learn .NET_FILE\\C#_Proplem_Solving_Course\\Convert_binary_to_decimal\\Convert_binary_to_decimal\\Program.cs",
+              "RelativeDocumentMoniker": "Convert_binary_to_decimal\\Program.cs",
+              "ToolTip": "C:\\Learn .NET_FILE\\C#_Proplem_Solving_Course\\Convert_binary_to_decimal\\Convert_binary_to_decimal\\Program.cs",
+              "RelativeToolTip": "Convert_binary_to_decimal\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T08:23:12.932Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

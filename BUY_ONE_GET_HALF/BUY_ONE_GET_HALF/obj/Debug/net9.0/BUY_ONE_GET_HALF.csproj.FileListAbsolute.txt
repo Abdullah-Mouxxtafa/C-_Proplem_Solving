@@ -1,0 +1,14 @@
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\BUY_ONE_GET_HALF\BUY_ONE_GET_HALF\bin\Debug\net9.0\BUY_ONE_GET_HALF.exe
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\BUY_ONE_GET_HALF\BUY_ONE_GET_HALF\bin\Debug\net9.0\BUY_ONE_GET_HALF.deps.json
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\BUY_ONE_GET_HALF\BUY_ONE_GET_HALF\bin\Debug\net9.0\BUY_ONE_GET_HALF.runtimeconfig.json
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\BUY_ONE_GET_HALF\BUY_ONE_GET_HALF\bin\Debug\net9.0\BUY_ONE_GET_HALF.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\BUY_ONE_GET_HALF\BUY_ONE_GET_HALF\bin\Debug\net9.0\BUY_ONE_GET_HALF.pdb
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\BUY_ONE_GET_HALF\BUY_ONE_GET_HALF\obj\Debug\net9.0\BUY_ONE_GET_HALF.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\BUY_ONE_GET_HALF\BUY_ONE_GET_HALF\obj\Debug\net9.0\BUY_ONE_GET_HALF.AssemblyInfoInputs.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\BUY_ONE_GET_HALF\BUY_ONE_GET_HALF\obj\Debug\net9.0\BUY_ONE_GET_HALF.AssemblyInfo.cs
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\BUY_ONE_GET_HALF\BUY_ONE_GET_HALF\obj\Debug\net9.0\BUY_ONE_GET_HALF.csproj.CoreCompileInputs.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\BUY_ONE_GET_HALF\BUY_ONE_GET_HALF\obj\Debug\net9.0\BUY_ONE_GET_HALF.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\BUY_ONE_GET_HALF\BUY_ONE_GET_HALF\obj\Debug\net9.0\refint\BUY_ONE_GET_HALF.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\BUY_ONE_GET_HALF\BUY_ONE_GET_HALF\obj\Debug\net9.0\BUY_ONE_GET_HALF.pdb
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\BUY_ONE_GET_HALF\BUY_ONE_GET_HALF\obj\Debug\net9.0\BUY_ONE_GET_HALF.genruntimeconfig.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\BUY_ONE_GET_HALF\BUY_ONE_GET_HALF\obj\Debug\net9.0\ref\BUY_ONE_GET_HALF.dll

@@ -1,0 +1,14 @@
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\weekend_customer\weekend_customer\bin\Debug\net9.0\weekend_customer.exe
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\weekend_customer\weekend_customer\bin\Debug\net9.0\weekend_customer.deps.json
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\weekend_customer\weekend_customer\bin\Debug\net9.0\weekend_customer.runtimeconfig.json
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\weekend_customer\weekend_customer\bin\Debug\net9.0\weekend_customer.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\weekend_customer\weekend_customer\bin\Debug\net9.0\weekend_customer.pdb
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\weekend_customer\weekend_customer\obj\Debug\net9.0\weekend_customer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\weekend_customer\weekend_customer\obj\Debug\net9.0\weekend_customer.AssemblyInfoInputs.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\weekend_customer\weekend_customer\obj\Debug\net9.0\weekend_customer.AssemblyInfo.cs
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\weekend_customer\weekend_customer\obj\Debug\net9.0\weekend_customer.csproj.CoreCompileInputs.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\weekend_customer\weekend_customer\obj\Debug\net9.0\weekend_customer.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\weekend_customer\weekend_customer\obj\Debug\net9.0\refint\weekend_customer.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\weekend_customer\weekend_customer\obj\Debug\net9.0\weekend_customer.pdb
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\weekend_customer\weekend_customer\obj\Debug\net9.0\weekend_customer.genruntimeconfig.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\weekend_customer\weekend_customer\obj\Debug\net9.0\ref\weekend_customer.dll

@@ -1,0 +1,14 @@
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Merg2array2\Merg2array2\bin\Debug\net9.0\Merg2array2.exe
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Merg2array2\Merg2array2\bin\Debug\net9.0\Merg2array2.deps.json
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Merg2array2\Merg2array2\bin\Debug\net9.0\Merg2array2.runtimeconfig.json
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Merg2array2\Merg2array2\bin\Debug\net9.0\Merg2array2.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Merg2array2\Merg2array2\bin\Debug\net9.0\Merg2array2.pdb
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Merg2array2\Merg2array2\obj\Debug\net9.0\Merg2array2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Merg2array2\Merg2array2\obj\Debug\net9.0\Merg2array2.AssemblyInfoInputs.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Merg2array2\Merg2array2\obj\Debug\net9.0\Merg2array2.AssemblyInfo.cs
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Merg2array2\Merg2array2\obj\Debug\net9.0\Merg2array2.csproj.CoreCompileInputs.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Merg2array2\Merg2array2\obj\Debug\net9.0\Merg2array2.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Merg2array2\Merg2array2\obj\Debug\net9.0\refint\Merg2array2.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Merg2array2\Merg2array2\obj\Debug\net9.0\Merg2array2.pdb
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Merg2array2\Merg2array2\obj\Debug\net9.0\Merg2array2.genruntimeconfig.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Merg2array2\Merg2array2\obj\Debug\net9.0\ref\Merg2array2.dll

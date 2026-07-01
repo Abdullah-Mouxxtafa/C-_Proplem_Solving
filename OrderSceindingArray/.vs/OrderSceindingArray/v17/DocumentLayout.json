@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Learn .NET_FILE\\C#_Proplem_Solving_Course\\OrderSceindingArray\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2E69E679-BF53-40E9-AF6A-1C2AF281AA38}|OrderSceindingArray\\OrderSceindingArray.csproj|c:\\learn .net_file\\c#_proplem_solving_course\\ordersceindingarray\\ordersceindingarray\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E69E679-BF53-40E9-AF6A-1C2AF281AA38}|OrderSceindingArray\\OrderSceindingArray.csproj|solutionrelative:ordersceindingarray\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Learn .NET_FILE\\C#_Proplem_Solving_Course\\OrderSceindingArray\\OrderSceindingArray\\Program.cs",
+              "RelativeDocumentMoniker": "OrderSceindingArray\\Program.cs",
+              "ToolTip": "C:\\Learn .NET_FILE\\C#_Proplem_Solving_Course\\OrderSceindingArray\\OrderSceindingArray\\Program.cs*",
+              "RelativeToolTip": "OrderSceindingArray\\Program.cs*",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAzwAwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-26T11:00:21.468Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

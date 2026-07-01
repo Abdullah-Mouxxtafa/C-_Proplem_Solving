@@ -1,0 +1,14 @@
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\store_sell_product\store_sell_product\bin\Debug\net9.0\store_sell_product.exe
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\store_sell_product\store_sell_product\bin\Debug\net9.0\store_sell_product.deps.json
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\store_sell_product\store_sell_product\bin\Debug\net9.0\store_sell_product.runtimeconfig.json
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\store_sell_product\store_sell_product\bin\Debug\net9.0\store_sell_product.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\store_sell_product\store_sell_product\bin\Debug\net9.0\store_sell_product.pdb
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\store_sell_product\store_sell_product\obj\Debug\net9.0\store_sell_product.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\store_sell_product\store_sell_product\obj\Debug\net9.0\store_sell_product.AssemblyInfoInputs.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\store_sell_product\store_sell_product\obj\Debug\net9.0\store_sell_product.AssemblyInfo.cs
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\store_sell_product\store_sell_product\obj\Debug\net9.0\store_sell_product.csproj.CoreCompileInputs.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\store_sell_product\store_sell_product\obj\Debug\net9.0\store_sell_product.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\store_sell_product\store_sell_product\obj\Debug\net9.0\refint\store_sell_product.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\store_sell_product\store_sell_product\obj\Debug\net9.0\store_sell_product.pdb
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\store_sell_product\store_sell_product\obj\Debug\net9.0\store_sell_product.genruntimeconfig.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\store_sell_product\store_sell_product\obj\Debug\net9.0\ref\store_sell_product.dll

@@ -1,0 +1,14 @@
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Remov_elementFromArray\Remov_elementFromArray\bin\Debug\net9.0\Remov_elementFromArray.exe
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Remov_elementFromArray\Remov_elementFromArray\bin\Debug\net9.0\Remov_elementFromArray.deps.json
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Remov_elementFromArray\Remov_elementFromArray\bin\Debug\net9.0\Remov_elementFromArray.runtimeconfig.json
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Remov_elementFromArray\Remov_elementFromArray\bin\Debug\net9.0\Remov_elementFromArray.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Remov_elementFromArray\Remov_elementFromArray\bin\Debug\net9.0\Remov_elementFromArray.pdb
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Remov_elementFromArray\Remov_elementFromArray\obj\Debug\net9.0\Remov_elementFromArray.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Remov_elementFromArray\Remov_elementFromArray\obj\Debug\net9.0\Remov_elementFromArray.AssemblyInfoInputs.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Remov_elementFromArray\Remov_elementFromArray\obj\Debug\net9.0\Remov_elementFromArray.AssemblyInfo.cs
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Remov_elementFromArray\Remov_elementFromArray\obj\Debug\net9.0\Remov_elementFromArray.csproj.CoreCompileInputs.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Remov_elementFromArray\Remov_elementFromArray\obj\Debug\net9.0\Remov_elementFromArray.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Remov_elementFromArray\Remov_elementFromArray\obj\Debug\net9.0\refint\Remov_elementFromArray.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Remov_elementFromArray\Remov_elementFromArray\obj\Debug\net9.0\Remov_elementFromArray.pdb
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Remov_elementFromArray\Remov_elementFromArray\obj\Debug\net9.0\Remov_elementFromArray.genruntimeconfig.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\Remov_elementFromArray\Remov_elementFromArray\obj\Debug\net9.0\ref\Remov_elementFromArray.dll

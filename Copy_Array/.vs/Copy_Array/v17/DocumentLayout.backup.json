@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Learn .NET_FILE\\C#_Proplem_Solving_Course\\Copy_Array\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F62A34D0-DE67-486D-AD4B-BF82EFE84F21}|Copy_Array\\Copy_Array.csproj|c:\\learn .net_file\\c#_proplem_solving_course\\copy_array\\copy_array\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F62A34D0-DE67-486D-AD4B-BF82EFE84F21}|Copy_Array\\Copy_Array.csproj|solutionrelative:copy_array\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Learn .NET_FILE\\C#_Proplem_Solving_Course\\Copy_Array\\Copy_Array\\Program.cs",
+              "RelativeDocumentMoniker": "Copy_Array\\Program.cs",
+              "ToolTip": "C:\\Learn .NET_FILE\\C#_Proplem_Solving_Course\\Copy_Array\\Copy_Array\\Program.cs",
+              "RelativeToolTip": "Copy_Array\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwBoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T18:05:11.984Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

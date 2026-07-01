@@ -1,0 +1,14 @@
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\RotatArray\RotatArray\obj\Debug\net9.0\RotatArray.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\RotatArray\RotatArray\obj\Debug\net9.0\RotatArray.AssemblyInfoInputs.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\RotatArray\RotatArray\obj\Debug\net9.0\RotatArray.AssemblyInfo.cs
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\RotatArray\RotatArray\obj\Debug\net9.0\RotatArray.csproj.CoreCompileInputs.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\RotatArray\RotatArray\bin\Debug\net9.0\RotatArray.exe
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\RotatArray\RotatArray\bin\Debug\net9.0\RotatArray.deps.json
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\RotatArray\RotatArray\bin\Debug\net9.0\RotatArray.runtimeconfig.json
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\RotatArray\RotatArray\bin\Debug\net9.0\RotatArray.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\RotatArray\RotatArray\bin\Debug\net9.0\RotatArray.pdb
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\RotatArray\RotatArray\obj\Debug\net9.0\RotatArray.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\RotatArray\RotatArray\obj\Debug\net9.0\refint\RotatArray.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\RotatArray\RotatArray\obj\Debug\net9.0\RotatArray.pdb
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\RotatArray\RotatArray\obj\Debug\net9.0\RotatArray.genruntimeconfig.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\RotatArray\RotatArray\obj\Debug\net9.0\ref\RotatArray.dll

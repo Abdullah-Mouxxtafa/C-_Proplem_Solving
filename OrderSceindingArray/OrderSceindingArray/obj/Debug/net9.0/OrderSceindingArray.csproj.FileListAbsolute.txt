@@ -1,0 +1,14 @@
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\OrderSceindingArray\OrderSceindingArray\bin\Debug\net9.0\OrderSceindingArray.exe
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\OrderSceindingArray\OrderSceindingArray\bin\Debug\net9.0\OrderSceindingArray.deps.json
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\OrderSceindingArray\OrderSceindingArray\bin\Debug\net9.0\OrderSceindingArray.runtimeconfig.json
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\OrderSceindingArray\OrderSceindingArray\bin\Debug\net9.0\OrderSceindingArray.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\OrderSceindingArray\OrderSceindingArray\bin\Debug\net9.0\OrderSceindingArray.pdb
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\OrderSceindingArray\OrderSceindingArray\obj\Debug\net9.0\OrderSceindingArray.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\OrderSceindingArray\OrderSceindingArray\obj\Debug\net9.0\OrderSceindingArray.AssemblyInfoInputs.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\OrderSceindingArray\OrderSceindingArray\obj\Debug\net9.0\OrderSceindingArray.AssemblyInfo.cs
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\OrderSceindingArray\OrderSceindingArray\obj\Debug\net9.0\OrderSceindingArray.csproj.CoreCompileInputs.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\OrderSceindingArray\OrderSceindingArray\obj\Debug\net9.0\OrderSceindingArray.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\OrderSceindingArray\OrderSceindingArray\obj\Debug\net9.0\refint\OrderSceindingArray.dll
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\OrderSceindingArray\OrderSceindingArray\obj\Debug\net9.0\OrderSceindingArray.pdb
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\OrderSceindingArray\OrderSceindingArray\obj\Debug\net9.0\OrderSceindingArray.genruntimeconfig.cache
+C:\Learn .NET_FILE\C#_Proplem_Solving_Course\OrderSceindingArray\OrderSceindingArray\obj\Debug\net9.0\ref\OrderSceindingArray.dll

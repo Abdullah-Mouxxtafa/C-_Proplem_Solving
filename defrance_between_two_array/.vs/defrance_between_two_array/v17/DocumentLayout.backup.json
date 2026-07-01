@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Learn .NET_FILE\\C#_Proplem_Solving_Course\\defrance_between_two_array\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C91F890A-5510-45A1-B3B7-C4F33C25CBA9}|defrance_between_two_array\\defrance_between_two_array.csproj|c:\\learn .net_file\\c#_proplem_solving_course\\defrance_between_two_array\\defrance_between_two_array\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C91F890A-5510-45A1-B3B7-C4F33C25CBA9}|defrance_between_two_array\\defrance_between_two_array.csproj|solutionrelative:defrance_between_two_array\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Learn .NET_FILE\\C#_Proplem_Solving_Course\\defrance_between_two_array\\defrance_between_two_array\\Program.cs",
+              "RelativeDocumentMoniker": "defrance_between_two_array\\Program.cs",
+              "ToolTip": "C:\\Learn .NET_FILE\\C#_Proplem_Solving_Course\\defrance_between_two_array\\defrance_between_two_array\\Program.cs",
+              "RelativeToolTip": "defrance_between_two_array\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T11:03:14.016Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
